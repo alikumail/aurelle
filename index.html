@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#faf7f2" />
+  <title>Aurelle — Jewelry with a Personal Card · Pakistan</title>
+  <meta name="description" content="Choose a piece of premium fashion jewelry, pair it with a card holding your photo and message, and send it to someone you love." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='none' stroke='%23b8945a' stroke-width='9'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__ring"></div>
+    <div class="preloader__word">Aurelle</div>
+  </div>
+
+  <!-- Announcement -->
+  <div class="announce">
+    <div class="announce__track">
+      <span>Free personalised card with every piece</span><span>✦</span>
+      <span>Cash on Delivery across Pakistan</span><span>✦</span>
+      <span>Free delivery over Rs 3,000</span><span>✦</span>
+      <span>Waterproof, tarnish-resistant stainless steel</span><span>✦</span>
+      <span>Free personalised card with every piece</span><span>✦</span>
+      <span>Cash on Delivery across Pakistan</span><span>✦</span>
+      <span>Free delivery over Rs 3,000</span><span>✦</span>
+      <span>Waterproof, tarnish-resistant stainless steel</span><span>✦</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <nav class="nav nav--left">
+      <a href="#/shop" data-link>Jewelry</a>
+      <a href="#/cards" data-link>Cards</a>
+      <a href="#/create" data-link>Create a Gift</a>
+    </nav>
+    <a href="#/" class="logo" data-link aria-label="Aurelle home">
+      <span class="logo__mark"></span>Aurelle
+    </a>
+    <div class="nav nav--right">
+      <button class="icon-btn" id="cartBtn" aria-label="Open bag">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="icon-btn burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#/shop" data-link>Jewelry</a>
+    <a href="#/cards" data-link>Cards</a>
+    <a href="#/create" data-link>Create a Gift</a>
+  </div>
+
+  <main id="view" class="view"></main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <div class="logo logo--lg"><span class="logo__mark"></span>Aurelle</div>
+      <p>Premium fashion jewelry in stainless steel and alloy, delivered across Pakistan with your own words and photo.</p>
+      <p class="footer__contact">WhatsApp +92 300 0000000 · hello@aurelle.pk</p>
+    </div>
+    <div class="footer__cols">
+      <div><h4>Shop</h4><a href="#/shop" data-link>All Jewelry</a><a href="#/cards" data-link>Card Templates</a><a href="#/create" data-link>Gift Studio</a></div>
+      <div><h4>Care</h4><a>Delivery &amp; COD</a><a>7-Day Exchange</a><a>Ring Sizing</a></div>
+      <div><h4>Showrooms</h4><a>Lahore · MM Alam Rd</a><a>Karachi · Clifton</a><a>Islamabad · F-7</a></div>
+    </div>
+    <p class="footer__note">Proof-of-concept prototype · Mock data only · Prices in PKR · No real payments · Photography via Unsplash</p>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="drawer" aria-label="Shopping bag">
+    <div class="drawer__head">
+      <h3>Your Bag</h3>
+      <button class="icon-btn" id="closeDrawer" aria-label="Close bag">✕</button>
+    </div>
+    <div class="drawer__body" id="drawerBody"></div>
+    <div class="drawer__foot" id="drawerFoot"></div>
+  </aside>
+
+  <!-- Mobile tab bar -->
+  <nav class="tabbar" aria-label="Primary">
+    <a href="#/" data-link><svg viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20h-5v-6H9v6H4z"/></svg><span>Home</span></a>
+    <a href="#/shop" data-link><svg viewBox="0 0 24 24"><circle cx="12" cy="14" r="6"/><path d="M9 5h6l-1.5 3h-3z"/></svg><span>Jewelry</span></a>
+    <a href="#/create" data-link class="tabbar__main"><span class="tabbar__plus"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><span>Create</span></a>
+    <a href="#/cards" data-link><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 9h6M9 13h6"/></svg><span>Cards</span></a>
+    <a href="#/bag" id="tabBag"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span>Bag</span><span class="cart-count">0</span></a>
+  </nav>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

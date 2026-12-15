@@ -1,0 +1,272 @@
+/* ------------------------------------------------------------------
+   Aurelle — hard-coded mock data for the proof of concept.
+   Market: Pakistan · Currency: PKR · Language: English
+   Catalogue: artificial / fashion jewelry only (stainless steel,
+   alloy, zircon, crystal, faux pearl). No real gold or silver.
+   Images: Unsplash (free under the Unsplash License),
+   plus one local product shot in /assets.
+------------------------------------------------------------------- */
+
+const U = (id, w = 900) =>
+  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
+
+window.AURELLE = {
+  brand: "Aurelle",
+  currency: "PKR",
+
+  /* Delivery rules (mock) */
+  freeDeliveryOver: 3000,
+  deliveryFee: 200,
+
+  cities: [
+    "Karachi", "Lahore", "Islamabad", "Rawalpindi", "Faisalabad",
+    "Multan", "Peshawar", "Quetta", "Sialkot", "Hyderabad", "Gujranwala",
+  ],
+
+  payments: [
+    { id: "cod", label: "Cash on Delivery", note: "Pay in cash when your gift arrives" },
+    { id: "card", label: "Debit / Credit Card", note: "Visa · Mastercard · UnionPay" },
+    { id: "jazzcash", label: "JazzCash", note: "Pay from your JazzCash wallet" },
+    { id: "easypaisa", label: "Easypaisa", note: "Pay from your Easypaisa wallet" },
+    { id: "bank", label: "Bank Transfer", note: "Details shared after order" },
+  ],
+
+  categories: ["All", "Rings", "Necklaces", "Earrings", "Bracelets", "Bridal"],
+
+  /* Colour finishes offered across the range (no real gold or silver). */
+  tones: ["Gold tone", "Silver tone", "Rose gold tone"],
+
+  products: [
+    {
+      id: "gold-wrap-bangle",
+      name: "Gilded Wrap Bangle",
+      category: "Bracelets",
+      price: 3450,
+      metal: ["Gold tone", "Silver tone", "Rose gold tone"],
+      material: "316L stainless steel",
+      img: "assets/gold-bangle.jpg",
+      tag: "Bestseller",
+      desc: "A sculptural wrap bangle in high-polish stainless steel. Waterproof, tarnish-resistant and made for everyday wear.",
+      contain: true,
+    },
+    {
+      id: "kundan-bridal-set",
+      name: "Kundan Bridal Set",
+      category: "Bridal",
+      price: 14950,
+      metal: ["Gold tone", "Antique gold tone"],
+      material: "Brass alloy · artificial kundan & faux ruby",
+      img: U("1601121141461-9d6647bca1ed"),
+      tag: "Shaadi Edit",
+      desc: "A statement necklace and jhumka set with artificial kundan and ruby-red stones. All the shine of the big day, at a fraction of the weight.",
+    },
+    {
+      id: "rose-sapphire-ring",
+      name: "Rosé Halo Ring",
+      category: "Rings",
+      price: 2250,
+      metal: ["Rose gold tone", "Gold tone", "Silver tone"],
+      material: "Stainless steel · pink crystal & zircon",
+      img: U("1603561591411-07134e71a2a9"),
+      tag: "New",
+      desc: "A cushion-cut pink crystal framed in a halo of sparkling zircon on a slender band.",
+    },
+    {
+      id: "halo-diamond-ring",
+      name: "Lumière Solitaire Ring",
+      category: "Rings",
+      price: 2650,
+      metal: ["Silver tone", "Gold tone"],
+      material: "Stainless steel · cubic zirconia",
+      img: U("1605100804763-247f67b3557e"),
+      tag: "Statement",
+      desc: "A brilliant-cut cubic zirconia centre stone in a vintage-inspired split-shank setting.",
+    },
+    {
+      id: "heart-pendant",
+      name: "Pavé Heart Pendant",
+      category: "Necklaces",
+      price: 1850,
+      metal: ["Silver tone", "Gold tone"],
+      material: "Stainless steel · zircon",
+      img: U("1588444837495-c6cfeb53f32d"),
+      tag: "Gift favourite",
+      desc: "An open heart outlined in hand-set zircon, on a fine 18-inch bead chain.",
+    },
+    {
+      id: "pearl-strand",
+      name: "Classic Faux Pearl Strand",
+      category: "Necklaces",
+      price: 3200,
+      metal: ["Silver tone clasp", "Gold tone clasp"],
+      material: "Shell pearls · alloy clasp",
+      img: U("1515562141207-7a88fb7ce338"),
+      desc: "Lustrous 7mm shell pearls, hand-knotted and finished with a sparkling floral clasp.",
+    },
+    {
+      id: "topaz-pendant",
+      name: "Midnight Crystal Pendant",
+      category: "Necklaces",
+      price: 1650,
+      metal: ["Gold tone", "Silver tone"],
+      material: "Stainless steel · blue crystal",
+      img: U("1599643478518-a784e5dc4c8f"),
+      desc: "A geometric blue crystal suspended from a delicate cable chain.",
+    },
+    {
+      id: "sapphire-drops",
+      name: "Royal Blue Drops",
+      category: "Earrings",
+      price: 3950,
+      metal: ["Silver tone"],
+      material: "Alloy · blue crystal & zircon",
+      img: U("1535632066927-ab7c9ab60908"),
+      tag: "Limited",
+      desc: "Pear-shaped blue crystals wrapped in baguette and round zircon, made for walima nights.",
+    },
+    {
+      id: "twisted-hoops",
+      name: "Twisted Hoops",
+      category: "Earrings",
+      price: 1450,
+      metal: ["Gold tone", "Silver tone", "Rose gold tone"],
+      material: "316L stainless steel",
+      img: U("1617038220319-276d3cfab638"),
+      desc: "Chunky, rope-twisted hoops with a satin glow. Light, hypoallergenic and everyday-ready.",
+    },
+    {
+      id: "heart-drops",
+      name: "Cobalt Heart Drops",
+      category: "Earrings",
+      price: 950,
+      metal: ["Gold tone"],
+      material: "Alloy · cobalt crystal",
+      img: U("1630019852942-f89202989a59"),
+      desc: "Faceted cobalt crystal hearts on slim French hooks. A sweet little Eidi.",
+    },
+    {
+      id: "chain-bracelet",
+      name: "Heritage Chain Bracelet",
+      category: "Bracelets",
+      price: 2350,
+      metal: ["Gold tone", "Silver tone"],
+      material: "316L stainless steel",
+      img: U("1602173574767-37ac01994b2a"),
+      desc: "Bold polished links with a hidden box clasp. Waterproof, and stacks beautifully with bangles.",
+    },
+    {
+      id: "filigree-kangan",
+      name: "Rose Filigree Kangan",
+      category: "Bracelets",
+      price: 2850,
+      metal: ["Rose gold tone", "Gold tone"],
+      material: "Alloy · zircon",
+      img: U("1611591437281-460bfbe1220a"),
+      tag: "Eid Edit",
+      desc: "An openwork kangan with delicate filigree loops, light enough to stack for mehndi or wear alone on Eid.",
+    },
+    {
+      id: "eternity-bracelet",
+      name: "Eternity Sparkle Bracelet",
+      category: "Bracelets",
+      price: 4250,
+      metal: ["Silver tone"],
+      material: "Alloy · cubic zirconia",
+      img: U("1573408301185-9146fe634ad0"),
+      tag: "Signature",
+      desc: "Interlocking ovals set with brilliant cubic zirconia. Light catches every link.",
+    },
+    {
+      id: "stacking-rings",
+      name: "Stone Stacking Rings (Set of 3)",
+      category: "Rings",
+      price: 1950,
+      metal: ["Gold tone"],
+      material: "Stainless steel · resin stones",
+      img: U("1608042314453-ae338d80c427"),
+      desc: "A trio of cabochon rings in coral, feroza and onyx colours, to wear together or apart.",
+    },
+  ],
+
+  /* Greeting-card templates. `title` is the front headline,
+     `ink` the accent colour used inside the card. */
+  cards: [
+    {
+      id: "eid",
+      name: "Eid Nights",
+      occasion: "Eid",
+      title: "Eid Mubarak",
+      img: U("1584551246679-0daf3d275d0f", 1000),
+      ink: "#8a5a1c",
+    },
+    {
+      id: "shaadi",
+      name: "Shaadi Red",
+      occasion: "Wedding",
+      title: "Shaadi Mubarak",
+      img: U("1610173827043-9db50e0d8ef9", 1000),
+      ink: "#9b1c2c",
+    },
+    {
+      id: "birthday",
+      name: "Birthday Bloom",
+      occasion: "Birthday",
+      title: "Happy Birthday",
+      img: U("1530103862676-de8c9debad1d", 1000),
+      ink: "#b0476a",
+    },
+    {
+      id: "love",
+      name: "With Love",
+      occasion: "Anniversary",
+      title: "Forever Yours",
+      img: U("1518199266791-5375a83190b7", 1000),
+      ink: "#a8505a",
+    },
+    {
+      id: "baby",
+      name: "Little Blessing",
+      occasion: "New Baby",
+      title: "Welcome, Little One",
+      img: U("1604917621956-10dfa7cce2e7", 1000),
+      ink: "#b0707a",
+    },
+    {
+      id: "gold",
+      name: "Noir & Gold",
+      occasion: "Congratulations",
+      title: "Mubarak Ho",
+      img: U("1607344645866-009c320b63e0", 1000),
+      ink: "#a2814b",
+    },
+    {
+      id: "thanks",
+      name: "Golden Fields",
+      occasion: "Thank You",
+      title: "Thank You",
+      img: U("1490750967868-88aa4486c946", 1000),
+      ink: "#b07a1f",
+    },
+  ],
+
+  messageIdeas: [
+    "Eid Mubarak! Wishing you a year full of barakah, laughter and love.",
+    "Shaadi Mubarak! May your life together shine brighter than this.",
+    "Happy birthday, jaan. You make every day sparkle ✨",
+    "Ammi, thank you for everything. You are my whole world.",
+  ],
+
+  fonts: [
+    { id: "script", label: "Script", css: "'Pinyon Script', cursive" },
+    { id: "serif", label: "Serif", css: "'Cormorant Garamond', serif" },
+    { id: "modern", label: "Modern", css: "'Inter', sans-serif" },
+  ],
+
+  media: {
+    hero: U("1611107683227-e9060eccd846", 1600),
+    cardsTile: U("1522748906645-95d8adfd52c7", 1200),
+    lifestyle: U("1596944924616-7b38e7cfac36", 1200),
+    detail: U("1506630448388-4e683c67ddb0", 1200),
+    bridal: U("1610173827043-9db50e0d8ef9", 1600),
+  },
+};
